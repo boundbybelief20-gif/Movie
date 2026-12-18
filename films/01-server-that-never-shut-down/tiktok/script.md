@@ -1,6 +1,6 @@
 ## TikTok cut: The Server That Never Shut Down (about 4 minutes)
 
-This is a vertical (9:16) cut of Film 1 for TikTok. It runs about 4 minutes 7 seconds, under the 5-minute limit. The first line is the hook, so it has to land in the first 3 seconds; keep the big text on screen from frame one. Captions are burned in, and all text sits in the middle of the frame, away from TikTok's buttons on the right and its caption area at the bottom. In the voiceover, gh0st_of_ben is read as "ghost of Ben" and benbuilds09 as "Ben builds oh nine".
+This is a vertical (9:16) cut of Film 1 for TikTok. It runs about 3 minutes 59 seconds, under the 5-minute limit. The first line is the hook, so it has to land in the first 3 seconds; keep the big text on screen from frame one. Captions are burned in, and all text sits in the middle of the frame, away from TikTok's buttons on the right and its caption area at the bottom. In the voiceover, gh0st_of_ben is read as "ghost of Ben" and benbuilds09 as "Ben builds oh nine".
 
 ### 0:00 — Hook
 
@@ -15,7 +15,7 @@ SOMEONE KEPT PLAYING.
 
 **NARRATOR:** But somebody kept logging in. Every night. For seven years.
 
-### 0:12 — The notebook
+### 0:11 — The notebook
 
 *A 3D bedroom, half packed in moving boxes. A sticker-covered notebook opens.*
 
@@ -29,7 +29,7 @@ dont share it theo said
 
 **NARRATOR:** Inside was an address. Blockhaven. The private server her whole class played on when they were eight.
 
-### 0:28 — One player online
+### 0:27 — One player online
 
 *A game server list on a dark screen. The entry loads.*
 
@@ -48,7 +48,7 @@ Players: 1 / 30
 
 **NARRATOR:** And the second she showed up, they left.
 
-### 0:44 — Blockhaven, 2016
+### 0:42 — Blockhaven, 2016
 
 *Bright daytime. Green hills, blue sky, an empty valley. A timeline slides 2024 back to 2016. The whitelist floats in.*
 
@@ -65,7 +65,7 @@ lilcoopster
 
 **NARRATOR:** Thirty kids. For one year, it was where everyone went after school.
 
-### 1:03 — The builds
+### 1:00 — The builds
 
 *Slow drifts: a dirt hut with no roof, a lopsided castle, a wooden bridge over the river with one figure on it.*
 
@@ -73,7 +73,7 @@ lilcoopster
 
 **NARRATOR:** And a quiet kid named Ben built a bridge. Ben was always the last one online.
 
-### 1:16 — Everyone left
+### 1:14 — Everyone left
 
 *A line graph of players per night draws itself, rising to 25 and sliding to zero. Then a card charge stamps on, again and again.*
 
@@ -85,7 +85,7 @@ BLOCKHAVEN HOSTING — $9.99
 
 **NARRATOR:** But nobody turned it off. Every month, nine ninety-nine. And the server stayed on.
 
-### 1:32 — The roof
+### 1:29 — The roof
 
 *Back to 2024, dusk, fog. Maya's hut on the hill: the roof is fixed. A wooden sign by the door. Then the camera pulls up and back to reveal the lit city in the valley.*
 
@@ -99,7 +99,7 @@ Maya's hut. Fixed the roof. Hope that's OK.
 
 **NARRATOR:** And down in the valley, where there had only ever been grass, there was a city.
 
-### 1:50 — The city
+### 1:45 — The city
 
 *Lantern-lit streets. A block copy of Pinecrest Elementary: flagpole, red doors. Cooper's castle standing. Cows in a farm. Each has a small sign.*
 
@@ -114,7 +114,7 @@ Sam's farm. The cows are fine.
 
 **NARRATOR:** Sam's farm. The cows are fine.
 
-### 2:06 — The logs
+### 2:01 — The logs
 
 *A server log scrolls, slowly, then faster until it blurs. Counters tick up.*
 
@@ -131,13 +131,13 @@ Sam's farm. The cows are fine.
 
 **NARRATOR:** The ghost showed up the very next night.
 
-### 2:36 — Who is Ben?
+### 2:31 — Who is Ben?
 
 *An empty 3D classroom, afternoon light. One desk in the third row slides out of line.*
 
 **NARRATOR:** Nobody had talked to Ben in years. In fourth grade, his desk was just empty one day. His family moved. Nobody said goodbye.
 
-### 2:48 — The signs
+### 2:42 — The signs
 
 *The town square. Maya's sign. Time-lapse: the sun sets and rises. A new sign appears beside it. Then more signs, one by one, like a trail.*
 
@@ -160,7 +160,7 @@ hi maya
 
 **NARRATOR:** I figured if I kept it going, there would be somewhere to come back to.
 
-### 3:16 — The Waiting Room
+### 3:10 — The Waiting Room
 
 *A tall stone building, warm light in every window. Inside, a long hall of thirty beds, each with a name sign.*
 
@@ -174,7 +174,7 @@ THE WAITING ROOM
 
 **NARRATOR:** Ben made one for everyone.
 
-### 3:33 — March 6, 2026
+### 3:27 — March 6, 2026
 
 *Black screen, date stamp. Then the town square full of faceless block figures in lantern light, a chat log scrolling beside them.*
 
@@ -195,7 +195,7 @@ gh0st_of_ben: took you long enough
 
 **NARRATOR:** Then the chat went quiet.
 
-### 3:53 — Ending
+### 3:46 — Ending
 
 *A new chat line. Music swells. The camera rises over the city into the fog. Cut to black. End card.*
 
