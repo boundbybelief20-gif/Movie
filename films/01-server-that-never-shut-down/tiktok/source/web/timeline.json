@@ -1,0 +1,375 @@
+{
+ "total": 239.662,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0,
+   "end": 11.488,
+   "lines": [
+    {
+     "t": 0.3,
+     "dur": 5.505,
+     "file": "vo/hook_0.wav",
+     "text": "In 2017, thirty kids stopped playing on this server. All thirty of them.",
+     "caption": "In 2017, thirty kids stopped playing on this server. All thirty of them."
+    },
+    {
+     "t": 6.305,
+     "dur": 3.883,
+     "file": "vo/hook_1.wav",
+     "text": "But somebody kept logging in. Every night. For seven years.",
+     "caption": "But somebody kept logging in. Every night. For seven years."
+    }
+   ]
+  },
+  {
+   "id": "bedroom",
+   "start": 11.488,
+   "end": 27.776,
+   "lines": [
+    {
+     "t": 11.988,
+     "dur": 8.086,
+     "file": "vo/bedroom_0.wav",
+     "text": "In the summer of 2024, Maya Lin was sixteen, packing up her room to move, when she found her notebook from third grade.",
+     "caption": "In the summer of 2024, Maya Lin was sixteen, packing up her room to move, when she found her notebook from third grade."
+    },
+    {
+     "t": 20.574,
+     "dur": 6.102,
+     "file": "vo/bedroom_1.wav",
+     "text": "Inside was an address. Blockhaven. The private server her whole class played on when they were eight.",
+     "caption": "Inside was an address. Blockhaven. The private server her whole class played on when they were eight."
+    }
+   ]
+  },
+  {
+   "id": "menu",
+   "start": 27.776,
+   "end": 42.551,
+   "lines": [
+    {
+     "t": 28.276,
+     "dur": 4.374,
+     "file": "vo/menu_0.wav",
+     "text": "She was sure it was dead. Servers cost money. She typed it in anyway.",
+     "caption": "She was sure it was dead. Servers cost money. She typed it in anyway."
+    },
+    {
+     "t": 33.15,
+     "dur": 1.601,
+     "file": "vo/menu_1.wav",
+     "text": "One player was online.",
+     "caption": "One player was online."
+    },
+    {
+     "t": 36.451,
+     "dur": 1.281,
+     "file": "vo/menu_2.wav",
+     "text": "She clicked join.",
+     "caption": "She clicked join."
+    },
+    {
+     "t": 39.231,
+     "dur": 2.219,
+     "file": "vo/menu_3.wav",
+     "text": "And the second she showed up, they left.",
+     "caption": "And the second she showed up, they left."
+    }
+   ]
+  },
+  {
+   "id": "2016",
+   "start": 42.551,
+   "end": 60.823,
+   "lines": [
+    {
+     "t": 43.051,
+     "dur": 12.225,
+     "file": "vo/2016_0.wav",
+     "text": "Blockhaven started in 2016. A twelve-year-old named Theo rented it for nine ninety-nine a month, on his mom's credit card, so his little brother's third grade class could play together.",
+     "caption": "Blockhaven started in 2016. A twelve-year-old named Theo rented it for nine ninety-nine a month, on his mom's credit card, so his little brother's third grade class could play together."
+    },
+    {
+     "t": 55.775,
+     "dur": 3.947,
+     "file": "vo/2016_1.wav",
+     "text": "Thirty kids. For one year, it was where everyone went after school.",
+     "caption": "Thirty kids. For one year, it was where everyone went after school."
+    }
+   ]
+  },
+  {
+   "id": "montage",
+   "start": 60.823,
+   "end": 74.017,
+   "lines": [
+    {
+     "t": 61.323,
+     "dur": 5.846,
+     "file": "vo/montage_0.wav",
+     "text": "Maya built a dirt hut, and never finished the roof. Cooper built a castle that fell down twice.",
+     "caption": "Maya built a dirt hut, and never finished the roof. Cooper built a castle that fell down twice."
+    },
+    {
+     "t": 67.669,
+     "dur": 5.249,
+     "file": "vo/montage_1.wav",
+     "text": "And a quiet kid named Ben built a bridge. Ben was always the last one online.",
+     "caption": "And a quiet kid named Ben built a bridge. Ben was always the last one online."
+    }
+   ]
+  },
+  {
+   "id": "decline",
+   "start": 74.017,
+   "end": 89.345,
+   "lines": [
+    {
+     "t": 74.517,
+     "dur": 8.107,
+     "file": "vo/decline_0.wav",
+     "text": "Then, like always, everyone left. New games. First phones. By December 2017, nobody was logging in.",
+     "caption": "Then, like always, everyone left. New games. First phones. By December 2017, nobody was logging in."
+    },
+    {
+     "t": 83.125,
+     "dur": 5.121,
+     "file": "vo/decline_1.wav",
+     "text": "But nobody turned it off. Every month, nine ninety-nine. And the server stayed on.",
+     "caption": "But nobody turned it off. Every month, nine ninety-nine. And the server stayed on."
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "start": 89.345,
+   "end": 105.605,
+   "lines": [
+    {
+     "t": 90.145,
+     "dur": 3.947,
+     "file": "vo/hut_0.wav",
+     "text": "Maya walked to her old hut. The roof was fixed. And there was a sign.",
+     "caption": "Maya walked to her old hut. The roof was fixed. And there was a sign."
+    },
+    {
+     "t": 94.593,
+     "dur": 3.073,
+     "file": "vo/hut_1.wav",
+     "text": "Maya's hut. Fixed the roof. Hope that's OK.",
+     "caption": "Maya's hut. Fixed the roof. Hope that's OK."
+    },
+    {
+     "t": 98.965,
+     "dur": 4.139,
+     "file": "vo/hut_2.wav",
+     "text": "And down in the valley, where there had only ever been grass, there was a city.",
+     "caption": "And down in the valley, where there had only ever been grass, there was a city."
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "start": 105.605,
+   "end": 121.215,
+   "lines": [
+    {
+     "t": 106.105,
+     "dur": 7.595,
+     "file": "vo/city_0.wav",
+     "text": "It was their school, Pinecrest Elementary, built block by block. And every base anyone had ever made was there, rebuilt.",
+     "caption": "It was their school, Pinecrest Elementary, built block by block. And every base anyone had ever made was there, rebuilt."
+    },
+    {
+     "t": 114.2,
+     "dur": 2.646,
+     "file": "vo/city_1.wav",
+     "text": "Cooper's castle. Third time's the charm.",
+     "caption": "Cooper's castle. Third time's the charm."
+    },
+    {
+     "t": 117.346,
+     "dur": 2.369,
+     "file": "vo/city_2.wav",
+     "text": "Sam's farm. The cows are fine.",
+     "caption": "Sam's farm. The cows are fine."
+    }
+   ]
+  },
+  {
+   "id": "logs",
+   "start": 121.215,
+   "end": 151.307,
+   "lines": [
+    {
+     "t": 121.715,
+     "dur": 9.515,
+     "file": "vo/logs_0.wav",
+     "text": "Theo still had the server logs. Since February 2017, a player called ghost of Ben had logged in almost every night, around nine.",
+     "caption": "Theo still had the server logs. Since February 2017, a player called ghost of Ben had logged in almost every night, around nine."
+    },
+    {
+     "t": 131.73,
+     "dur": 4.502,
+     "file": "vo/logs_1.wav",
+     "text": "Two thousand, one hundred and ninety nights. More than four million blocks.",
+     "caption": "Two thousand, one hundred and ninety nights. More than four million blocks."
+    },
+    {
+     "t": 136.732,
+     "dur": 10.326,
+     "file": "vo/logs_2.wav",
+     "text": "There was no ghost of Ben on the original list. But there was a ben builds oh nine. He logged off for the last time on February 14th, 2017.",
+     "caption": "There was no ghost of Ben on the original list. But there was a ben builds oh nine. He logged off for the last time on February 14th, 2017."
+    },
+    {
+     "t": 147.558,
+     "dur": 2.049,
+     "file": "vo/logs_3.wav",
+     "text": "The ghost showed up the very next night.",
+     "caption": "The ghost showed up the very next night."
+    }
+   ]
+  },
+  {
+   "id": "desk",
+   "start": 151.307,
+   "end": 162.291,
+   "lines": [
+    {
+     "t": 151.807,
+     "dur": 8.385,
+     "file": "vo/desk_0.wav",
+     "text": "Nobody had talked to Ben in years. In fourth grade, his desk was just empty one day. His family moved. Nobody said goodbye.",
+     "caption": "Nobody had talked to Ben in years. In fourth grade, his desk was just empty one day. His family moved. Nobody said goodbye."
+    }
+   ]
+  },
+  {
+   "id": "signs",
+   "start": 162.291,
+   "end": 190.701,
+   "lines": [
+    {
+     "t": 162.791,
+     "dur": 2.433,
+     "file": "vo/signs_0.wav",
+     "text": "So Maya placed a sign in the town square.",
+     "caption": "So Maya placed a sign in the town square."
+    },
+    {
+     "t": 165.724,
+     "dur": 1.451,
+     "file": "vo/signs_1.wav",
+     "text": "Ben? It's Maya.",
+     "caption": "Ben? It's Maya."
+    },
+    {
+     "t": 168.675,
+     "dur": 1.985,
+     "file": "vo/signs_2.wav",
+     "text": "The next day, there was an answer.",
+     "caption": "The next day, there was an answer."
+    },
+    {
+     "t": 171.16,
+     "dur": 1.089,
+     "file": "vo/signs_3.wav",
+     "text": "Hi, Maya.",
+     "caption": "hi maya"
+    },
+    {
+     "t": 174.149,
+     "dur": 4.865,
+     "file": "vo/signs_4.wav",
+     "text": "For a week they talked like that. One sign at a time. Never online together.",
+     "caption": "For a week they talked like that. One sign at a time. Never online together."
+    },
+    {
+     "t": 179.513,
+     "dur": 3.862,
+     "file": "vo/signs_5.wav",
+     "text": "I didn't really know anyone at the new school. So I just kept building.",
+     "caption": "i didnt really know anyone at the new school. so i just kept building"
+    },
+    {
+     "t": 183.875,
+     "dur": 3.926,
+     "file": "vo/signs_6.wav",
+     "text": "I figured if I kept it going, there would be somewhere to come back to.",
+     "caption": "i figured if i kept it going there would be somewhere to come back to"
+    }
+   ]
+  },
+  {
+   "id": "beds",
+   "start": 190.701,
+   "end": 207.458,
+   "lines": [
+    {
+     "t": 191.201,
+     "dur": 6.017,
+     "file": "vo/beds_0.wav",
+     "text": "In the middle of the city was one building he never put a sign on. Inside, there were thirty beds.",
+     "caption": "In the middle of the city was one building he never put a sign on. Inside, there were thirty beds."
+    },
+    {
+     "t": 197.718,
+     "dur": 3.926,
+     "file": "vo/beds_1.wav",
+     "text": "In the game, a bed is where you respawn. The place you come back to.",
+     "caption": "In the game, a bed is where you respawn. The place you come back to."
+    },
+    {
+     "t": 202.944,
+     "dur": 1.814,
+     "file": "vo/beds_2.wav",
+     "text": "Ben made one for everyone.",
+     "caption": "Ben made one for everyone."
+    }
+   ]
+  },
+  {
+   "id": "reunion",
+   "start": 207.458,
+   "end": 226.162,
+   "lines": [
+    {
+     "t": 207.858,
+     "dur": 5.334,
+     "file": "vo/reunion_0.wav",
+     "text": "Maya posted the screenshots. By the weekend, the old class had found each other again.",
+     "caption": "Maya posted the screenshots. By the weekend, the old class had found each other again."
+    },
+    {
+     "t": 213.692,
+     "dur": 3.563,
+     "file": "vo/reunion_1.wav",
+     "text": "March 6th, 2026. Nine p.m.",
+     "caption": "March 6th, 2026. Nine p.m."
+    },
+    {
+     "t": 218.555,
+     "dur": 2.07,
+     "file": "vo/reunion_2.wav",
+     "text": "Twenty-three of the thirty came back.",
+     "caption": "Twenty-three of the thirty came back."
+    },
+    {
+     "t": 222.325,
+     "dur": 1.537,
+     "file": "vo/reunion_3.wav",
+     "text": "Then the chat went quiet.",
+     "caption": "Then the chat went quiet."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 226.162,
+   "end": 239.662,
+   "lines": []
+  }
+ ]
+}
