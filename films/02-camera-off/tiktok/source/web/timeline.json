@@ -1,0 +1,299 @@
+{
+ "total": 240.321,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0,
+   "end": 28.039,
+   "lines": [
+    {
+     "t": 1.6,
+     "dur": 6.998,
+     "file": "vo/hook_0.wav",
+     "text": "On the first morning of online school, twenty-three of the twenty-four kids in Room 14 turned their cameras on.",
+     "caption": "On the first morning of online school, twenty-three of the twenty-four kids in Room 14 turned their cameras on."
+    },
+    {
+     "t": 9.998,
+     "dur": 1.025,
+     "file": "vo/hook_1.wav",
+     "text": "One didn't.",
+     "caption": "One didn't."
+    },
+    {
+     "t": 12.723,
+     "dur": 6.422,
+     "file": "vo/hook_2.wav",
+     "text": "For the rest of the year, that square never changed. No face. No voice. Just a name. J. Reyes.",
+     "caption": "For the rest of the year, that square never changed. No face. No voice. Just a name. J. Reyes."
+    },
+    {
+     "t": 20.245,
+     "dur": 6.294,
+     "file": "vo/hook_3.wav",
+     "text": "By June, everyone in Room 14 said that kid was their best friend. None of them had ever met them.",
+     "caption": "By June, everyone in Room 14 said that kid was their best friend. None of them had ever met them."
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "start": 28.039,
+   "end": 46.844,
+   "lines": [
+    {
+     "t": 28.539,
+     "dur": 8.939,
+     "file": "vo/school_0.wav",
+     "text": "March 2020. Schools closed in a single week. At Harlow Elementary, fifth grade turned into a grid of faces on a laptop.",
+     "caption": "March 2020. Schools closed in a single week. At Harlow Elementary, fifth grade turned into a grid of faces on a laptop."
+    },
+    {
+     "t": 37.978,
+     "dur": 7.766,
+     "file": "vo/school_1.wav",
+     "text": "J. Reyes never turned their camera on. Never unmuted. They only typed. Every morning, they were the first to say good morning.",
+     "caption": "J. Reyes never turned their camera on. Never unmuted. They only typed. Every morning, they were the first to say good morning."
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "start": 46.844,
+   "end": 66.673,
+   "lines": [
+    {
+     "t": 47.344,
+     "dur": 7.339,
+     "file": "vo/chat_0.wav",
+     "text": "Nobody remembered a J. Reyes from before. Their teacher, Mr. Bennett, just said J. was part of the class now.",
+     "caption": "Nobody remembered a J. Reyes from before. Their teacher, Mr. Bennett, just said J. was part of the class now."
+    },
+    {
+     "t": 55.183,
+     "dur": 10.39,
+     "file": "vo/chat_1.wav",
+     "text": "And J. became the most important person in Room 14. They explained math better than the textbook. They answered the questions other kids were too embarrassed to ask.",
+     "caption": "And J. became the most important person in Room 14. They explained math better than the textbook. They answered the questions other kids were too embarrassed to ask."
+    }
+   ]
+  },
+  {
+   "id": "birthday",
+   "start": 66.673,
+   "end": 86.71,
+   "lines": [
+    {
+     "t": 67.173,
+     "dur": 4.075,
+     "file": "vo/birthday_0.wav",
+     "text": "On May 8th, Lucy Chen turned eleven. Her party was cancelled.",
+     "caption": "On May 8th, Lucy Chen turned eleven. Her party was cancelled."
+    },
+    {
+     "t": 72.349,
+     "dur": 3.585,
+     "file": "vo/birthday_1.wav",
+     "text": "At 1:00, every camera in class flipped to a paper sign.",
+     "caption": "At 1:00, every camera in class flipped to a paper sign."
+    },
+    {
+     "t": 78.633,
+     "dur": 6.977,
+     "file": "vo/birthday_2.wav",
+     "text": "J. Reyes had secretly messaged every kid the night before, with a letter to draw and the exact minute to hold it up.",
+     "caption": "J. Reyes had secretly messaged every kid the night before, with a letter to draw and the exact minute to hold it up."
+    }
+   ]
+  },
+  {
+   "id": "tyler",
+   "start": 86.71,
+   "end": 109.491,
+   "lines": [
+    {
+     "t": 87.21,
+     "dur": 9.963,
+     "file": "vo/tyler_0.wav",
+     "text": "Tyler Brooks was ten, home alone all day while his parents worked double shifts at the hospital. One afternoon, he put his head down on his desk and didn't lift it.",
+     "caption": "Tyler Brooks was ten, home alone all day while his parents worked double shifts at the hospital. One afternoon, he put his head down on his desk and didn't lift it."
+    },
+    {
+     "t": 98.473,
+     "dur": 1.814,
+     "file": "vo/tyler_1.wav",
+     "text": "Only one person noticed.",
+     "caption": "Only one person noticed."
+    },
+    {
+     "t": 103.387,
+     "dur": 4.203,
+     "file": "vo/tyler_2.wav",
+     "text": "J. stayed with him in the chat for three hours, until his mom got home.",
+     "caption": "J. stayed with him in the chat for three hours, until his mom got home."
+    }
+   ]
+  },
+  {
+   "id": "nobody",
+   "start": 109.491,
+   "end": 131.239,
+   "lines": [
+    {
+     "t": 109.991,
+     "dur": 6.401,
+     "file": "vo/nobody_0.wav",
+     "text": "On the last day of school, Room 14 made a plan. In the fall, they would finally meet J. in person.",
+     "caption": "On the last day of school, Room 14 made a plan. In the fall, they would finally meet J. in person."
+    },
+    {
+     "t": 116.891,
+     "dur": 5.099,
+     "file": "vo/nobody_1.wav",
+     "text": "But at middle school, there was no J. Reyes. Not in the school. Not in the whole district.",
+     "caption": "But at middle school, there was no J. Reyes. Not in the school. Not in the whole district."
+    },
+    {
+     "t": 123.291,
+     "dur": 6.849,
+     "file": "vo/nobody_2.wav",
+     "text": "A fake account. A teacher in disguise. A ghost. But a ghost doesn't stay three hours with a scared kid.",
+     "caption": "A fake account. A teacher in disguise. A ghost. But a ghost doesn't stay three hours with a scared kid."
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "start": 131.239,
+   "end": 158.774,
+   "lines": [
+    {
+     "t": 131.739,
+     "dur": 9.686,
+     "file": "vo/dev_0.wav",
+     "text": "Four years later, Dev Patel went back through nine thousand old chat messages. Every day, at 10:15 and at 2:00, J. left for five minutes.",
+     "caption": "Four years later, Dev Patel went back through nine thousand old chat messages. Every day, at 10:15 and at 2:00, J. left for five minutes."
+    },
+    {
+     "t": 141.925,
+     "dur": 4.075,
+     "file": "vo/dev_1.wav",
+     "text": "Once, they apologized for a beeping sound. They had never unmuted.",
+     "caption": "Once, they apologized for a beeping sound. They had never unmuted."
+    },
+    {
+     "t": 147.101,
+     "dur": 3.947,
+     "file": "vo/dev_2.wav",
+     "text": "Then Dev found an old art assignment. Draw the view from your window.",
+     "caption": "Then Dev found an old art assignment. Draw the view from your window."
+    },
+    {
+     "t": 152.148,
+     "dur": 5.526,
+     "file": "vo/dev_3.wav",
+     "text": "J.'s drawing was a parking garage, a big painted H, and a little orange helicopter.",
+     "caption": "J.'s drawing was a parking garage, a big painted H, and a little orange helicopter."
+    }
+   ]
+  },
+  {
+   "id": "hospital",
+   "start": 158.774,
+   "end": 172.91,
+   "lines": [
+    {
+     "t": 159.274,
+     "dur": 1.302,
+     "file": "vo/hospital_0.wav",
+     "text": "It was a hospital.",
+     "caption": "It was a hospital."
+    },
+    {
+     "t": 162.676,
+     "dur": 8.534,
+     "file": "vo/hospital_1.wav",
+     "text": "Mr. Bennett finally explained. J.'s family had asked for one thing. Don't tell the other kids. Let J. just be a kid in a class.",
+     "caption": "Mr. Bennett finally explained. J.'s family had asked for one thing. Don't tell the other kids. Let J. just be a kid in a class."
+    }
+   ]
+  },
+  {
+   "id": "jaime",
+   "start": 172.91,
+   "end": 201.773,
+   "lines": [
+    {
+     "t": 173.41,
+     "dur": 5.462,
+     "file": "vo/jaime_0.wav",
+     "text": "Two weeks later, a message came in. Hi Room 14. It's Jaime. Jaime Reyes.",
+     "caption": "Two weeks later, a message came in. Hi Room 14. It's Jaime. Jaime Reyes."
+    },
+    {
+     "t": 180.372,
+     "dur": 8.107,
+     "file": "vo/jaime_1.wav",
+     "text": "I was waiting for a heart transplant. I kept my camera off so you wouldn't see the tubes and the monitors. With it off, I was just J.",
+     "caption": "I was waiting for a heart transplant. I kept my camera off so you wouldn't see the tubes and the monitors. With it off, I was just J."
+    },
+    {
+     "t": 189.579,
+     "dur": 6.465,
+     "file": "vo/jaime_2.wav",
+     "text": "The beeping was my heart monitor. The day I helped Tyler, I was scared too. You guys were the best part of it.",
+     "caption": "The beeping was my heart monitor. The day I helped Tyler, I was scared too. You guys were the best part of it."
+    },
+    {
+     "t": 197.344,
+     "dur": 3.329,
+     "file": "vo/jaime_3.wav",
+     "text": "In July 2020, Jaime got a new heart.",
+     "caption": "In July 2020, Jaime got a new heart."
+    }
+   ]
+  },
+  {
+   "id": "reunion",
+   "start": 201.773,
+   "end": 226.211,
+   "lines": [
+    {
+     "t": 202.173,
+     "dur": 6.081,
+     "file": "vo/reunion_0.wav",
+     "text": "September 2025. Room 14 met at the old playground. A car pulled in.",
+     "caption": "September 2025. Room 14 met at the old playground. A car pulled in."
+    },
+    {
+     "t": 209.753,
+     "dur": 5.163,
+     "file": "vo/reunion_1.wav",
+     "text": "At 1:00 exactly, the same minute as Lucy's birthday, they held up their signs.",
+     "caption": "At 1:00 exactly, the same minute as Lucy's birthday, they held up their signs."
+    },
+    {
+     "t": 217.817,
+     "dur": 6.294,
+     "file": "vo/reunion_2.wav",
+     "text": "Five and a half years later, all twenty-four kids from Room 14 were finally in the same place.",
+     "caption": "Five and a half years later, all twenty-four kids from Room 14 were finally in the same place."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 226.211,
+   "end": 240.321,
+   "lines": [
+    {
+     "t": 226.711,
+     "dur": 1.11,
+     "file": "vo/end_0.wav",
+     "text": "Cameras on.",
+     "caption": "Cameras on."
+    }
+   ]
+  }
+ ]
+}
