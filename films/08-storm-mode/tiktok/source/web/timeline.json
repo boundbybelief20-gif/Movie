@@ -1,0 +1,326 @@
+{
+ "total": 236.749,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0,
+   "end": 23.043,
+   "lines": [
+    {
+     "t": 1.2,
+     "dur": 6.87,
+     "file": "vo/hook_0.wav",
+     "text": "At 4:12 in the morning, three hundred tablets lit up in one small town. Every one of them belonged to a kid.",
+     "caption": "At 4:12 in the morning, three hundred tablets lit up in one small town. Every one of them belonged to a kid."
+    },
+    {
+     "t": 9.37,
+     "dur": 3.798,
+     "file": "vo/hook_1.wav",
+     "text": "Rosie, wake up a grown-up. Go to the basement. Bring Biscuit.",
+     "caption": "Rosie, wake up a grown-up. Go to the basement. Bring Biscuit."
+    },
+    {
+     "t": 14.268,
+     "dur": 3.606,
+     "file": "vo/hook_2.wav",
+     "text": "Biscuit was Rosie's dog. She never told the app his name.",
+     "caption": "Biscuit was Rosie's dog. She never told the app his name."
+    },
+    {
+     "t": 19.174,
+     "dur": 2.369,
+     "file": "vo/hook_3.wav",
+     "text": "Nine minutes later, a tornado hit.",
+     "caption": "Nine minutes later, a tornado hit."
+    }
+   ]
+  },
+  {
+   "id": "town",
+   "start": 23.043,
+   "end": 49.892,
+   "lines": [
+    {
+     "t": 23.543,
+     "dur": 6.123,
+     "file": "vo/town_0.wav",
+     "text": "This was Pell River, June 2019. Across town, it was happening in other bedrooms.",
+     "caption": "This was Pell River, June 2019. Across town, it was happening in other bedrooms."
+    },
+    {
+     "t": 30.166,
+     "dur": 8.598,
+     "file": "vo/town_1.wav",
+     "text": "Jonah's said to bring his cat, Pickles. Ava's said Mr. Hoppers, her stuffed rabbit. Eli didn't have a pet. His said, bring your grown-up.",
+     "caption": "Jonah's said to bring his cat, Pickles. Ava's said Mr. Hoppers, her stuffed rabbit. Eli didn't have a pet. His said, bring your grown-up."
+    },
+    {
+     "t": 39.264,
+     "dur": 5.889,
+     "file": "vo/town_2.wav",
+     "text": "Dozens of kids knocked on their parents' doors at four in the morning. Most parents didn't believe it.",
+     "caption": "Dozens of kids knocked on their parents' doors at four in the morning. Most parents didn't believe it."
+    },
+    {
+     "t": 46.253,
+     "dur": 2.539,
+     "file": "vo/town_3.wav",
+     "text": "Most of them went to the basement anyway.",
+     "caption": "Most of them went to the basement anyway."
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "start": 49.892,
+   "end": 67.835,
+   "lines": [
+    {
+     "t": 50.392,
+     "dur": 5.803,
+     "file": "vo/app_0.wav",
+     "text": "The app was called Skybuddy. A weather app for little kids, with a smiling cloud named Nimbus.",
+     "caption": "The app was called Skybuddy. A weather app for little kids, with a smiling cloud named Nimbus."
+    },
+    {
+     "t": 56.695,
+     "dur": 6.273,
+     "file": "vo/app_1.wav",
+     "text": "It had no emergency alerts. And the company said it never sent one. No record. No message.",
+     "caption": "It had no emergency alerts. And the company said it never sent one. No record. No message."
+    },
+    {
+     "t": 64.068,
+     "dur": 2.667,
+     "file": "vo/app_2.wav",
+     "text": "By morning, it was gone from every tablet.",
+     "caption": "By morning, it was gone from every tablet."
+    }
+   ]
+  },
+  {
+   "id": "theories",
+   "start": 67.835,
+   "end": 79.089,
+   "lines": [
+    {
+     "t": 68.335,
+     "dur": 5.782,
+     "file": "vo/theories_0.wav",
+     "text": "For four years, the kids of Pell River had theories. A hacker. A glitch. A secret test.",
+     "caption": "For four years, the kids of Pell River had theories. A hacker. A glitch. A secret test."
+    },
+    {
+     "t": 74.617,
+     "dur": 3.371,
+     "file": "vo/theories_1.wav",
+     "text": "The little kids believed something else. Nimbus woke up.",
+     "caption": "The little kids believed something else. Nimbus woke up."
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "start": 79.089,
+   "end": 103.941,
+   "lines": [
+    {
+     "t": 79.589,
+     "dur": 6.379,
+     "file": "vo/timeline_0.wav",
+     "text": "Here's what really happened that night. At 3:58, lightning knocked out the town's tornado siren.",
+     "caption": "Here's what really happened that night. At 3:58, lightning knocked out the town's tornado siren."
+    },
+    {
+     "t": 86.468,
+     "dur": 8.214,
+     "file": "vo/timeline_1.wav",
+     "text": "At 4:03, the storm took out the only cell tower. So when the tornado warning went out at 4:09, nobody's phone got it.",
+     "caption": "At 4:03, the storm took out the only cell tower. So when the tornado warning went out at 4:09, nobody's phone got it."
+    },
+    {
+     "t": 95.182,
+     "dur": 7.659,
+     "file": "vo/timeline_2.wav",
+     "text": "But the internet ran through buried cables. And the only things still online, plugged in next to beds, were the kids' tablets.",
+     "caption": "But the internet ran through buried cables. And the only things still online, plugged in next to beds, were the kids' tablets."
+    }
+   ]
+  },
+  {
+   "id": "tornado",
+   "start": 103.941,
+   "end": 119.301,
+   "lines": [
+    {
+     "t": 104.441,
+     "dur": 4.523,
+     "file": "vo/tornado_0.wav",
+     "text": "The tornado was on the ground for six minutes. Sixty-one homes were hit.",
+     "caption": "The tornado was on the ground for six minutes. Sixty-one homes were hit."
+    },
+    {
+     "t": 110.065,
+     "dur": 3.435,
+     "file": "vo/tornado_1.wav",
+     "text": "One of them was Rosie's. The roof above her bed was gone.",
+     "caption": "One of them was Rosie's. The roof above her bed was gone."
+    },
+    {
+     "t": 115.6,
+     "dur": 1.601,
+     "file": "vo/tornado_2.wav",
+     "text": "Nobody died that night.",
+     "caption": "Nobody died that night."
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "start": 119.301,
+   "end": 139.996,
+   "lines": [
+    {
+     "t": 119.801,
+     "dur": 5.867,
+     "file": "vo/kitchen_0.wav",
+     "text": "In 2023, Rosie and her classmate Jonah were thirteen, and done with theories.",
+     "caption": "In 2023, Rosie and her classmate Jonah were thirteen, and done with theories."
+    },
+    {
+     "t": 126.168,
+     "dur": 7.553,
+     "file": "vo/kitchen_1.wav",
+     "text": "They lined up screenshots from forty-one kids. Every message was different. Every one arrived at the exact same second.",
+     "caption": "They lined up screenshots from forty-one kids. Every message was different. Every one arrived at the exact same second."
+    },
+    {
+     "t": 134.821,
+     "dur": 4.075,
+     "file": "vo/kitchen_2.wav",
+     "text": "And the pet names? When you first set up the app, Nimbus asked you something.",
+     "caption": "And the pet names? When you first set up the app, Nimbus asked you something."
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "start": 139.996,
+   "end": 156.795,
+   "lines": [
+    {
+     "t": 140.496,
+     "dur": 2.134,
+     "file": "vo/team_0.wav",
+     "text": "Who keeps you company when it storms?",
+     "caption": "Who keeps you company when it storms?"
+    },
+    {
+     "t": 143.93,
+     "dur": 6.614,
+     "file": "vo/team_1.wav",
+     "text": "The company had shut down, but an old copy of its website listed eleven people. One of them worked nights.",
+     "caption": "The company had shut down, but an old copy of its website listed eleven people. One of them worked nights."
+    },
+    {
+     "t": 151.044,
+     "dur": 4.651,
+     "file": "vo/team_2.wav",
+     "text": "Dana Okoro. Rosie emailed her. Three weeks later, Dana wrote back.",
+     "caption": "Dana Okoro. Rosie emailed her. Three weeks later, Dana wrote back."
+    }
+   ]
+  },
+  {
+   "id": "dana",
+   "start": 156.795,
+   "end": 187.071,
+   "lines": [
+    {
+     "t": 157.295,
+     "dur": 8.982,
+     "file": "vo/dana_0.wav",
+     "text": "I had the county scanner on. I heard the siren was down, and the cell tower too. I realized nobody in that town was going to hear the warning.",
+     "caption": "I had the county scanner on. I heard the siren was down, and the cell tower too. I realized nobody in that town was going to hear the warning."
+    },
+    {
+     "t": 167.577,
+     "dur": 5.291,
+     "file": "vo/dana_1.wav",
+     "text": "I knew a kid would ignore a weather warning. I didn't think a kid would ignore their dog's name.",
+     "caption": "I knew a kid would ignore a weather warning. I didn't think a kid would ignore their dog's name."
+    },
+    {
+     "t": 174.569,
+     "dur": 7.51,
+     "file": "vo/dana_2.wav",
+     "text": "Dana pressed send at 4:12 and nine seconds. Then, by the rules, she deleted it. She was fired the next week.",
+     "caption": "Dana pressed send at 4:12 and nine seconds. Then, by the rules, she deleted it. She was fired the next week."
+    },
+    {
+     "t": 183.179,
+     "dur": 1.793,
+     "file": "vo/dana_3.wav",
+     "text": "She never knew if it had helped.",
+     "caption": "She never knew if it had helped."
+    }
+   ]
+  },
+  {
+   "id": "hall",
+   "start": 187.071,
+   "end": 207.039,
+   "lines": [
+    {
+     "t": 187.571,
+     "dur": 4.417,
+     "file": "vo/hall_0.wav",
+     "text": "That summer, Rosie and Jonah read Dana's emails at a town meeting.",
+     "caption": "That summer, Rosie and Jonah read Dana's emails at a town meeting."
+    },
+    {
+     "t": 192.488,
+     "dur": 9.494,
+     "file": "vo/hall_1.wav",
+     "text": "When they finished, a dad stood up. His family was in the basement because his seven-year-old wouldn't stop knocking. Then another parent stood up. Then another.",
+     "caption": "When they finished, a dad stood up. His family was in the basement because his seven-year-old wouldn't stop knocking. Then another parent stood up. Then another."
+    },
+    {
+     "t": 203.082,
+     "dur": 1.857,
+     "file": "vo/hall_2.wav",
+     "text": "Thirty-four families stood up.",
+     "caption": "Thirty-four families stood up."
+    }
+   ]
+  },
+  {
+   "id": "siren",
+   "start": 207.039,
+   "end": 222.249,
+   "lines": [
+    {
+     "t": 207.539,
+     "dur": 8.001,
+     "file": "vo/siren_0.wav",
+     "text": "In 2024, Pell River put up a new siren, one that lightning can't silence. The town voted on its name.",
+     "caption": "In 2024, Pell River put up a new siren, one that lightning can't silence. The town voted on its name."
+    },
+    {
+     "t": 216.839,
+     "dur": 4.31,
+     "file": "vo/siren_1.wav",
+     "text": "Dana came to the first test. So did Rosie. And so did Biscuit.",
+     "caption": "Dana came to the first test. So did Rosie. And so did Biscuit."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 222.249,
+   "end": 236.749,
+   "lines": []
+  }
+ ]
+}
